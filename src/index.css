@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+
+
+
+
+
+
+
+
+/* google font family cdn  link use location index.html*/
+body {
+  font-family: 'Inter', sans-serif;
+}
